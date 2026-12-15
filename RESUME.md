@@ -12,7 +12,7 @@
 
 **Agent Platform Engineer / AWS AI Hero:** 백엔드 개발과 DevOps/SRE 경험을 바탕으로 AI 에이전트의 개발과 운영을 지원하는 플랫폼을 만듭니다.
 
-**에이전트 플랫폼 개발:** 개인 프로젝트인 OpsPresso Agent Platform에서 에이전트 오케스트레이션, 모델 라우팅, 장기 기억, 근거 검색, 격리 개발 환경과 앱 배포를 독립 서비스로 개발합니다. Studio의 대화에서 Forge의 코드 작성, Delivery의 빌드·배포·운영으로 이어지는 흐름을 구성합니다.
+**현재 활동:** 클러쉬에서 AI 에이전트 플랫폼 AgentOps를 개발하고 운영합니다. 개인 프로젝트인 OpsPresso에서는 개발자 도구 VibeMon, romty, Toast를 만듭니다.
 
 **백엔드·SRE 경험:** Java, Spring, Node.js 등을 활용한 서비스 개발과 AWS, Kubernetes 기반 인프라 운영을 경험했습니다. 당근마켓에서는 멀티 클러스터 관리, 배포 자동화, 모니터링과 장애 대응을 담당했습니다. 이 경험을 에이전트 플랫폼의 신뢰성과 개발자 경험을 개선하는 데 활용합니다.
 
@@ -45,6 +45,12 @@ Amazon Bedrock · AWS DeepRacer
 ### 클러쉬 (Clush) | Agent Platform Engineer
 
 *2026.09 - 현재* | [www.clush.ai](https://www.clush.ai/)
+
+**AgentOps 개발 및 운영**
+
+- **에이전트 실행**: MCP 도구 연동, 실행 승인과 추적, 모델 요청 라우팅 및 사용량·비용 관리
+- **기억과 검색**: 세션 간 작업 맥락을 유지하는 장기 기억과 문서 원문을 근거로 제시하는 검색 기능 개발
+- **개발과 배포**: 격리된 환경에서 코드 작성과 테스트를 수행하고 GitOps로 앱을 배포하는 흐름 설계
 
 ### 당근마켓 | DevOps Engineer / SRE
 
@@ -175,30 +181,34 @@ Amazon Bedrock · AWS DeepRacer
 
 ## 🚀 개인 프로젝트 (Personal Projects)
 
-### Agent Platform (OpsPresso)
+### 옵스프레소 (OpsPresso)
 
-*2026.07 - 현재* | [플랫폼 소개](https://opspresso.com/#platform) | [Agent Studio](https://studio.agrt.dev)
+*2019.09 - 현재* | [opspresso.com](https://opspresso.com)
 
-AI 에이전트가 대화에서 기획·개발·배포까지 진행하도록 연결하는 개인 프로젝트입니다. Studio, Models, Memory, Knowledge, Forge, Delivery 여섯 서비스가 각자의 설정·데이터·권한·콘솔을 소유합니다.
+개발자가 작업 상태를 확인하고, 중단한 작업을 이어가고, 반복 작업을 자동화할 수 있도록 돕는 도구를 만듭니다.
 
-- **Agent Studio**: 에이전트 구성과 실행, MCP 도구·스킬·서브에이전트, 도구 승인·트레이스·지출 한도, 서비스 OIDC 신원 제공
-- **Agent Models**: 공급자 연결과 모델 사용 승인, 요청 라우팅, 모델·사용자·Agent·서비스별 사용량·비용 관리
-- **Agent Memory**: 규칙·선호·결정·경험의 장기 기억, 범위별 공유와 버전 관리, Claude Code·Codex와 세션 간 작업 인계
-- **Agent Knowledge**: 문서·녹음 수집, 전사·회의록, 원문 근거 검색(RAG), 지식 그래프와 온톨로지
-- **Agent Forge**: 영속 Workspace와 격리 Sandbox, 코딩 CLI 세션, 실행 프로필·GitHub 연결·보호 Git 작업 승인
-- **Agent Delivery**: application.yaml 적용, 앱 리소스·시크릿 전달, Argo Workflows 기반 빌드·테스트, GitOps 배포·환경 승격·롤백
-- **공통 계약과 확장**: agent-platform에서 아키텍처·서비스 계약·인수 시나리오·공통 CI를 관리하고, agent-plugins에서 스킬과 MCP 선언을 관리
+- [GitHub 조직](https://github.com/opspresso)
+- 도커 이미지 빌드/배포 자동화
+- 클라우드 인프라 관리 도구 개발
+- 기술 스택: Docker, GitHub Actions, Terraform, AWS
 
-Studio는 Memory·Knowledge·Forge·Delivery의 MCP 도구로 작업을 요청하고, 각 서비스가 실행과 승인을 관리합니다. 모델 호출은 Models가 담당합니다.
+#### VibeMon
 
-- [앱 개발·배포 흐름](https://opspresso.com/#workflow) | [공개 스킬·플러그인](https://github.com/opspresso/agent-plugins)
-- 기술 스택: TypeScript, Node.js, Next.js, PostgreSQL, MCP, OIDC, Docker, Kubernetes, Argo Workflows, Argo CD, Terraform, AWS
+*2026.01 - 현재* | [vibemon.io](https://vibemon.io/)
 
-### romty
+AI 코딩 에이전트의 작업 상태와 사용량, 서버와 Kubernetes 클러스터 지표를 한곳에서 확인하는 모니터링 도구입니다.
+
+- **ESP32 하드웨어**: 172×320 LCD에 픽셀 아트 캐릭터로 AI 상태 시각화, WiFi 자동 설정 지원
+- **Electron 데스크톱 앱**: 시스템 트레이 연동, 멀티 윈도우 지원, npm 패키지(`vibemon`)로 배포
+- **웹 대시보드**: WebSocket 기반 실시간 에이전트 모니터링 ([vibemon.io](https://vibemon.io/))
+- [GitHub 저장소](https://github.com/opspresso/vibemon-app)
+- 기술 스택: ESP32 C++, Electron, Next.js, AWS DynamoDB, WebSocket, Terraform
+
+#### romty
 
 *2026.08 - 현재* | [romty.dev](https://romty.dev)
 
-TUI를 닫아도 셸 세션이 살아있는 터미널 워크스페이스 매니저입니다. 분리된 데몬이 셸 PTY를 소유하기 때문에 창을 닫아도 모든 프로세스가 그대로 유지되며, 다시 열면 재연결하여 놓친 출력을 재생합니다.
+터미널을 닫거나 SSH 연결이 끊겨도 호스트에서 셸과 코딩 에이전트를 계속 실행하는 터미널 워크스페이스입니다.
 
 - **분리형 데몬**: 데몬이 PTY를 소유하여 TUI 종료 후에도 프로세스 유지, 재접속 시 놓친 출력 재생
 - **프로젝트 워크스페이스**: 루트 디렉터리와 하위 디렉터리를 프로젝트로 묶고 각 프로젝트에 터미널 탭 제공 (10,000줄 스크롤백)
@@ -206,17 +216,15 @@ TUI를 닫아도 셸 세션이 살아있는 터미널 워크스페이스 매니�
 - [GitHub 저장소](https://github.com/opspresso/romty)
 - 기술 스택: Go, PTY, TUI (macOS, Linux)
 
-### VibeMon
+#### 토스트 (Toast)
 
-*2026.01 - 현재* | [vibemon.io](https://vibemon.io/)
+*2025.04 - 현재* | [toastapp.dev](https://toastapp.dev)
 
-픽셀 아트 캐릭터로 AI 어시스턴트의 실시간 상태를 시각화하는 모니터링 시스템. Claude Code, Codex, Kiro, OpenClaw 등 AI 코딩 도구의 작업 상태(thinking, working, idle 등)를 ESP32 하드웨어 디스플레이와 Electron 데스크톱 앱으로 한눈에 확인할 수 있습니다.
+자주 쓰는 작업을 버튼으로 구성하는 macOS·Windows 런처입니다.
 
-- **ESP32 하드웨어**: 172×320 LCD에 픽셀 아트 캐릭터로 AI 상태 시각화, WiFi 자동 설정 지원
-- **Electron 데스크톱 앱**: 시스템 트레이 연동, 멀티 윈도우 지원, npm 패키지(`vibemon`)로 배포
-- **웹 대시보드**: WebSocket 기반 실시간 에이전트 모니터링 ([vibemon.io](https://vibemon.io/))
-- [GitHub (앱)](https://github.com/opspresso/vibemon-app) | [GitHub (웹)](https://github.com/opspresso/vibemon-web)
-- 기술 스택: ESP32 C++, Electron, Next.js, AWS DynamoDB, WebSocket, Terraform
+- **전역 단축키**: 사용자가 지정한 키 조합으로 런처를 엽니다.
+- **작업 자동화**: 앱과 파일을 열거나 명령과 스크립트를 실행하는 동작을 한 버튼에 연결합니다.
+- [GitHub 저장소](https://github.com/opspresso/toast-app)
 
 ### GH Highlight Me 크롬 확장
 
@@ -230,17 +238,6 @@ GitHub 이슈, PR, 댓글, 리뷰, 커밋에서 자신의 사용자명과 설정
 - [GitHub 저장소](https://github.com/nalbam/gh-highlight-me)
 - 기술 스택: JavaScript, Chrome Extension API (Manifest V3)
 
-### 토스트 (Toast)
-
-*2025.04 - 현재* | [toastapp.dev](https://toastapp.dev)
-
-토스트로 더 빠르게 작업하세요: 자주 사용하는 앱, 웹사이트, 파일을 단 하나의 단축키로 실행하여 생산성을 높여보세요.
-
-- **핵심 기능**: 간단하고 직관적인 인터페이스와 강력한 기능을 제공합니다.
-- **전역 단축키**: 커스터마이징 가능한 단축키로 어디서든 토스트 팝업을 빠르게 실행할 수 있습니다.
-- **다양한 액션**: 명령 실행, URL 열기, 파일 실행, 키보드 단축키 사용, 스크립트 실행 등 다양한 작업을 수행할 수 있습니다.
-- [GitHub (앱)](https://github.com/opspresso/toast-app) | [GitHub (웹)](https://github.com/opspresso/toast-web)
-
 ### AWS Colorful Navbar 크롬 확장
 
 *2023.01 - 현재* | [Chrome Web Store](https://chromewebstore.google.com/detail/aws-colorful-navbar/kgifmgnlchjjippdpkblbdlfidcpceme)
@@ -251,17 +248,6 @@ AWS 콘솔 네비게이션 바에 리전별 색상 그라디언트와 국기 아
 - **국기 표시**: 리전 선택기 옆에 해당 국가 국기 아이콘 표시
 - [GitHub 저장소](https://github.com/nalbam/aws-navbar-extension)
 - 기술 스택: JavaScript, Chrome Extension API
-
-### 옵스프레소 (OpsPresso)
-
-*2019.09 - 현재* | [opspresso.com](https://opspresso.com)
-
-AI 에이전트 플랫폼과 개발자 도구를 만드는 독립 개인 프로젝트입니다. Agent Platform의 여섯 서비스와 VibeMon, romty, Toast를 개발하고, IaC·GitOps·DevOps·SRE 경험을 제품과 운영에 적용합니다.
-
-- [GitHub 조직](https://github.com/opspresso)
-- 도커 이미지 빌드/배포 자동화
-- 클라우드 인프라 관리 도구 개발
-- 기술 스택: Docker, GitHub Actions, Terraform, AWS
 
 ### 체온 알람 서비스 (Body Temperature Alarm)
 

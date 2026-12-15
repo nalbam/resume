@@ -10,7 +10,7 @@
 
 ## 👨‍💻 간략 소개
 
-백엔드 개발과 DevOps/SRE 경험을 바탕으로 AI 에이전트의 개발과 운영을 지원하는 플랫폼을 만듭니다. 개인 프로젝트인 OpsPresso Agent Platform에서 Studio, Models, Memory, Knowledge, Forge, Delivery 여섯 서비스를 연결해 에이전트 실행부터 앱 개발·배포까지 다루고 있습니다. AWS AI Hero로서 클라우드와 AI 분야의 경험을 커뮤니티에 공유합니다.
+클러쉬에서 AI 에이전트 플랫폼 AgentOps를 개발하고 운영합니다. 개인 프로젝트인 OpsPresso에서는 개발자 도구 VibeMon, romty, Toast를 만듭니다. AWS AI Hero로서 클라우드와 AI 분야의 경험을 커뮤니티에 공유합니다.
 
 ---
 
